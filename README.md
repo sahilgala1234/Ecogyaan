@@ -7,9 +7,7 @@ A premium, eco-themed checkout experience built with **Next.js 15 (App Router)**
 ---
 
 ## 🚀 Live Demo
-
-> Deploy to Vercel: [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/YOUR_USERNAME/ecoyaan-checkout)
-
+https://ecoyaan-checkout-self.vercel.app/
 ---
 
 ## ✨ Features
